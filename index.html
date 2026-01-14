@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Color Palette Generator</h1>
+    <p>Generate beautiful color palettes based on color theory harmony rules. Choose a base color and explore complementary, analogous, triadic, and more.</p>
+    <div class="controls">
+        <div>
+            <label for="base-color">Base Color</label>
+            <div class="color-input-group">
+                <input type="color" id="base-color" value="#3b82f6">
+                <input type="text" id="base-color-hex" value="#3b82f6">
+            </div>
+        </div>
+        <div>
+            <label for="harmony-rule">Harmony Rule</label>
+            <select id="harmony-rule">
+                <option value="complementary">Complementary</option>
+                <option value="analogous">Analogous</option>
+                <option value="triadic">Triadic</option>
+                <option value="split-complementary">Split Complementary</option>
+                <option value="tetradic">Tetradic</option>
+                <option value="monochromatic">Monochromatic</option>
+            </select>
+        </div>
+    </div>
+    <div class="palette">
+    </div>
+    <button id="random-color-btn">Random Color</button>
+    </div>
+    <script src="tinycolor.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
